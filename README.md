@@ -1,3 +1,6 @@
+NOTE: Newest questions appear on itch.io first; GitHub releases are periodic snapshots. 
+https://reddoggaming.itch.io/gnovos-qa-source
+
 This is the full question and answer pool from my game GnoVos.
 
 It includes every question and answer I’ve created, generated, and manually reviewed, available in .txt, .csv, and .json. All of the questions are based off of the World English Bible (WEB) translation. WEB is Public Domain. 
