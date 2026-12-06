@@ -1,5 +1,5 @@
 NOTE: Newest questions appear on itch.io first; GitHub releases are periodic snapshots. 
-https://reddoggaming.itch.io/gnovos-qa-source
+https://reddoggaming.itch.io/gnovos
 
 This is the full question and answer pool from my game GnoVos.
 
